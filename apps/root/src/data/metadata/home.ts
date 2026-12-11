@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 export const homeMetadata: Metadata = {
   title: 'Full-Stack Engineer',
   description:
-    'Full-Stack Engineer with 10+ years of frontend craft, shipping complete products — Next.js frontends, Python/FastAPI backends, and production LLM pipelines. Reduced load times by 80% at FightCamp.',
+    'Full-Stack Engineer with 8+ years of frontend craft, shipping complete products — Next.js frontends, Python/FastAPI backends, and production LLM pipelines. Reduced load times by 80% at FightCamp.',
   keywords: [
     'Daniel Joffe',
     'Full-Stack Engineer',
