@@ -6,7 +6,7 @@ export const rootMetadata: Metadata = {
     template: '%s | Daniel Joffe - Full-Stack Engineer',
   },
   description:
-    'Full-stack engineer with 10+ years of frontend craft, shipping complete products — Next.js frontends, Python/FastAPI backends, and production LLM pipelines. Reduced load times by 80% at FightCamp.',
+    'Full-stack engineer with 8+ years of frontend craft, shipping complete products — Next.js frontends, Python/FastAPI backends, and production LLM pipelines. Reduced load times by 80% at FightCamp.',
   keywords: [
     'Daniel Joffe',
     'Full-Stack Engineer',
@@ -45,14 +45,14 @@ export const rootMetadata: Metadata = {
     url: 'https://danieljoffe.com',
     title: 'Daniel Joffe | Full-Stack Engineer',
     description:
-      'Full-stack engineer with 10+ years experience. Reduced load times by 80% at FightCamp. Built component libraries used by 80% of apps.',
+      'Full-stack engineer with 8+ years experience. Reduced load times by 80% at FightCamp. Built component libraries used by 80% of apps.',
     siteName: 'Daniel Joffe',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Daniel Joffe | Full-Stack Engineer',
     description:
-      'Full-stack engineer with 10+ years of frontend craft, shipping complete products — frontends, backends, and production LLM pipelines.',
+      'Full-stack engineer with 8+ years of frontend craft, shipping complete products — frontends, backends, and production LLM pipelines.',
     creator: '@danieljoffe',
   },
   robots: {

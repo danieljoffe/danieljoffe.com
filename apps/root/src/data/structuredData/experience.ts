@@ -93,7 +93,7 @@ export const experienceRootStructuredData: CollectionPageStructuredData = {
   '@type': 'CollectionPage',
   name: `Experience | ${FULL_NAME} - Full-Stack Engineer`,
   description:
-    'Five companies, ten years. Every engagement left the team faster and more autonomous than I found them.',
+    'Five companies, 8+ years. Every engagement left the team faster and more autonomous than I found them.',
   url: `${DOMAIN_URL}${EXPERIENCE_LINK.href}`,
   author: member,
   mainEntity: {

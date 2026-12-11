@@ -32,7 +32,7 @@ export default function ExperiencePage() {
         <div className='text-center space-y-4'>
           <Heading variant='hero'>Where I&apos;ve worked, what I built</Heading>
           <Text variant='subtitle' className='max-w-xl mx-auto'>
-            Five companies, ten years. Each engagement left the team faster and
+            Five companies, 8+ years. Each engagement left the team faster and
             more autonomous than I found them.
           </Text>
         </div>

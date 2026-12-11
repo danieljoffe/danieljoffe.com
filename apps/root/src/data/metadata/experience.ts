@@ -6,7 +6,7 @@ export const experienceRootMetadata: Metadata = {
   // "| Daniel Joffe - Full-Stack Engineer" suffix (was doubled here).
   title: 'Experience',
   description:
-    'Five companies, ten years. Every engagement left the team faster and more autonomous than I found them.',
+    'Five companies, 8+ years. Every engagement left the team faster and more autonomous than I found them.',
   keywords: [
     FULL_NAME,
     'Portfolio',
@@ -28,7 +28,7 @@ export const experienceRootMetadata: Metadata = {
   openGraph: {
     title: `${FULL_NAME} - Professional Experience & Work History`,
     description:
-      'Five companies, ten years. Every engagement left the team faster and more autonomous than I found them.',
+      'Five companies, 8+ years. Every engagement left the team faster and more autonomous than I found them.',
     url: `${DOMAIN_URL}${EXPERIENCE_LINK.href}`,
     type: 'website',
     siteName: FULL_NAME,
@@ -36,7 +36,7 @@ export const experienceRootMetadata: Metadata = {
   twitter: {
     title: `${FULL_NAME} - Professional Experience & Work History`,
     description:
-      'Five companies, ten years. Every engagement left the team faster and more autonomous.',
+      'Five companies, 8+ years. Every engagement left the team faster and more autonomous.',
     card: 'summary_large_image',
   },
 };

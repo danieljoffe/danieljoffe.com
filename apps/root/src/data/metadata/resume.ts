@@ -27,7 +27,7 @@ export const resumeMetadata: Metadata = {
   openGraph: {
     title: 'Daniel Joffe — Résumé',
     description:
-      'Full-stack engineer with over a decade shipping production software. Experience, skills, selected projects, and a downloadable PDF.',
+      'Full-stack engineer with 8+ years shipping production software. Experience, skills, selected projects, and a downloadable PDF.',
     url: `https://danieljoffe.com/resume`,
     type: 'profile',
     siteName: 'Daniel Joffe',
