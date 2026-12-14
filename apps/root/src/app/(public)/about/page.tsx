@@ -119,7 +119,7 @@ export default function About() {
             80%.
           </Text>
           <Text variant='bodyLg'>
-            I&apos;ve been doing this for over a decade, across startups (Winc,
+            I&apos;ve been doing this for 8+ years, across startups (Winc,
             FightCamp), enterprise (Internet Brands), and specialized
             environments (The Library Corporation). The common thread: every
             role left the team faster and more autonomous than I found them.

@@ -83,7 +83,7 @@ export default function Index() {
                 Los Angeles, CA
               </IconText>
               <IconText icon={<Briefcase className='h-3.5 w-3.5' />}>
-                10+ years
+                8+ years
               </IconText>
             </div>
 
