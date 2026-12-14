@@ -1,6 +1,6 @@
 # Content Style Guide & Tone
 
-Voice, structure, and tone rules for every content surface on danieljoffe.com: long-form (blog posts, project case studies, experience entries) **and** short-form (hero headlines, thumbnail titles and excerpts, CTAs). Daniel is the sole author; the positioning is "senior frontend consultant with a decade of shipped work." Every surface should sound like the same person talking.
+Voice, structure, and tone rules for every content surface on danieljoffe.com: long-form (blog posts, project case studies, experience entries) **and** short-form (hero headlines, thumbnail titles and excerpts, CTAs). Daniel is the sole author; the positioning is "senior frontend consultant with 8+ years of shipped work." Every surface should sound like the same person talking.
 
 ## Brand voice pillars
 
