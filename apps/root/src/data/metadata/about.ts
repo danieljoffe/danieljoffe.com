@@ -5,7 +5,7 @@ export const aboutMetadata: Metadata = {
   // "| Daniel Joffe - Full-Stack Engineer". The previous full string doubled it.
   title: 'About',
   description:
-    '10+ years building performant web applications. Specializing in React, Vue, TypeScript, and performance optimization.',
+    '8+ years building performant web applications. Specializing in React, Vue, TypeScript, and performance optimization.',
   keywords: [
     'Daniel Joffe',
     'About',
@@ -25,7 +25,7 @@ export const aboutMetadata: Metadata = {
   },
   openGraph: {
     title: `About Daniel Joffe - Professional Journey & Experience`,
-    description: `10+ years of full-stack engineering. Career timeline, technical expertise, and contact form.`,
+    description: `8+ years of full-stack engineering. Career timeline, technical expertise, and contact form.`,
     url: `https://danieljoffe.com/about`,
     type: 'website',
     siteName: 'Daniel Joffe',

@@ -26,10 +26,9 @@ interface ResumeEducation {
   detail: string | undefined;
 }
 
-// Years framing harmonized to the rest of the site ("over a decade" / "10+
-// years"); the Doc currently reads "8+ years" — reconcile there.
+// Years framing matches the rest of the site and the resume Doc: "8+ years".
 export const resumeSummary =
-  'Senior full-stack engineer with over a decade shipping production software — React/TypeScript on the frontend, Node.js and Python/FastAPI with Supabase on the backend. I led the performance overhaul at FightCamp (10s → 2s mobile load, +40 Lighthouse, −39% bounce), built a React component library adopted by ~80% of applications at Internet Brands, and shipped a self-serve CMS at Winc that unblocked 200+ marketing pages. Equally comfortable owning features end-to-end at an early-stage startup or raising the reliability bar on a larger team.';
+  'Senior full-stack engineer with 8+ years shipping production software — React/TypeScript on the frontend, Node.js and Python/FastAPI with Supabase on the backend. I led the performance overhaul at FightCamp (10s → 2s mobile load, +40 Lighthouse, −39% bounce), built a React component library adopted by ~80% of applications at Internet Brands, and shipped a self-serve CMS at Winc that unblocked 200+ marketing pages. Equally comfortable owning features end-to-end at an early-stage startup or raising the reliability bar on a larger team.';
 
 export const resumeSkills: ResumeSkillGroup[] = [
   {
